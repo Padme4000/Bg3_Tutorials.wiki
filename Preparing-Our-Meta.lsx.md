@@ -18,11 +18,13 @@ Copy the Mods folder into your workspace folder. The very first folder of your m
 
 So one way to make your Meta.lsx is by using so far [my mini tool](https://www.nexusmods.com/baldursgate3/mods/502) however once setup please update the first part of the code with this:
 
-`<?xml version="1.0" encoding="UTF-8"?>
+```
+<?xml version="1.0" encoding="UTF-8"?>
 <save>
     <version major="4" minor="0" revision="8" build="2"/>
     <region id="Config">
         <node id="root">
-            <children>`
+            <children>
+```
 
 This due to the code in my tool removing indentation on this section and it is needed. 
