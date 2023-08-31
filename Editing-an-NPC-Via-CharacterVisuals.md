@@ -4,9 +4,9 @@ First if you haven't already unpack the game files.[This video tutorial should h
 
 Location of CharacterVisuals in the game files.
 
-Public\Shared\Content\[PAK]_CharacterVisuals\\_merged.lsf
-Public\SharedDev\Content\[PAK]_CharacterVisuals\\_merged.lsf
-Public\Gustav\Content\[PAK]_CharacterVisuals\\_merged.lsf
-Public\GustavDev\Content\[PAK]_CharacterVisuals\\_merged.lsf
+Public\Shared\Content\[PAK]_CharacterVisuals\ _merged.lsf
+Public\SharedDev\Content\[PAK]_CharacterVisuals\ _merged.lsf
+Public\Gustav\Content\[PAK]_CharacterVisuals\ _merged.lsf
+Public\GustavDev\Content\[PAK]_CharacterVisuals\ _merged.lsf
 
 So first what we want to do if it isn't already is convert those files to .lsx so we can open them with our editing program. People tend to use [Notepad ++](https://notepad-plus-plus.org/downloads/) or [Visual Studio](https://visualstudio.microsoft.com/). I personally use Notepad ++ and that is what will be shown in my tutorials.
