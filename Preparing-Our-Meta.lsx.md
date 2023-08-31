@@ -16,7 +16,11 @@ Copy the Mods folder into your workspace folder. The very first folder of your m
 
 # Mini Tool
 
-So one way to make your Meta.lsx is by using so far [my mini tool](https://www.nexusmods.com/baldursgate3/mods/502) however once setup please update the first part of the code with this:
+So one way to make your Meta.lsx is by using so far [my mini tool](https://www.nexusmods.com/baldursgate3/mods/502) 
+
+[This video shows how to use my tool to edit the meta](https://youtu.be/tanDAq3JKPU?si=4jYqrTAmim10K9l8)
+
+however once setup please update the first part of the code with this:
 
 ```ruby
 <?xml version="1.0" encoding="UTF-8"?>
