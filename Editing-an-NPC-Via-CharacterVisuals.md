@@ -1,4 +1,4 @@
-So one of the main places where NPC's have their hair, skin, eyes and colours all defined is in the CharacterVisuals.lsf
+So one of the main places where NPC's have their hair, skin, eyes and colours all defined is in the CharacterVisuals
 
 First if you haven't already unpack the game files.[This video tutorial should help you get started.](https://youtu.be/91jX0vYhDkg?si=YSVRL7YNYd4Fq6fh)
 
