@@ -7,4 +7,6 @@ Public\SharedDev\Content\[PAK]_CharacterVisuals\ _merged.lsf
 Public\Gustav\Content\[PAK]_CharacterVisuals\ _merged.lsf
 Public\GustavDev\Content\[PAK]_CharacterVisuals\ _merged.lsf
 
-So first what we want to do if it isn't already is convert those files to .lsx so we can open them with our editing program. People tend to use [Notepad ++](https://notepad-plus-plus.org/downloads/) or [Visual Studio](https://visualstudio.microsoft.com/). I personally use Notepad ++ and that is what will be shown in my tutorials.
+Characters will be split across these files and some like Companions across multiple. 
+
+So first what we want to do if it isn't already is convert those files to .lsx so we can open them with our editing program.
