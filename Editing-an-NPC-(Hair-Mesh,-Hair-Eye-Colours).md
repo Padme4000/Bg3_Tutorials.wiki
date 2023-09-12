@@ -42,11 +42,13 @@ WIP FROM THIS POINT ON
 but once you find them copy their section into your mods folder. Path can be Public/Yoursharedfolder/Content/[PAK]_CharacterVisuals/_merged.lsf even if the entry is in the Gustav section.
 
 then find the <node id="RealMaterialOverrides" /> section of that whole section you just copied over.
-Image
+
+![Image](https://i.imgur.com/MwsMxIp.png)
+
 in this section you replace the VisualResource ID with the ID of the thing you want to change it to.
 if I use modders multi tool index search to find this hair VisualResource ID I can see it is the HAIR_HUM_M_Gale so I would then find the ID of the Hair I want to replace it with and paste that over the VisualResource ID in the charactervisuals merged
-Image
 
+![](https://i.imgur.com/lKmquYT.png)
 
 So first what we want to do if it isn't already is convert those files to .lsx so we can open them with our editing program.
 
@@ -78,7 +80,7 @@ So if editing a texture I want to go all the way down to the texture bank sectio
 
 using this section as an example
 
-![](https://imgur.com/a/muar8HA)
+![](https://i.imgur.com/X3tD4g6.png)
 
 Generated/Public/Shared/Assets/Characters/_Models/Humans/HUM_M_NKD/HUM_M_Gale/Resources/HUM_M_NKD_Body_Gale_CLEA.DDS
 
@@ -111,7 +113,7 @@ Thinking of making it a separate exe on the page too just for ease of use.
 
 For these values never have any , in between the numbers.
 
-IMAGE
+![](https://i.imgur.com/2U2w6Ma.png)
 
 hair colours include eyebrow, beard, body hair and them all.
 
