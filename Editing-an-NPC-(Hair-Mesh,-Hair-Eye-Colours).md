@@ -1,3 +1,5 @@
+# Character Visuals
+
 So one of the main places where NPC's have their hair, skin, eyes and colours all defined is in the CharacterVisuals
 
 for changing a characters hair/beard mesh also best to do it here. to avoid wrong skeleton behaviours and maybe conflicting with other mods that may add NPC hairs for Tav
