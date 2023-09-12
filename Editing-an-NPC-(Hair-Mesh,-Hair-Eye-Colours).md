@@ -15,10 +15,10 @@ Cons:
 
 Location of CharacterVisuals in the game files.
 
-Public\Shared\Content\[PAK]_CharacterVisuals\ _merged.lsf
-Public\SharedDev\Content\[PAK]_CharacterVisuals\ _merged.lsf
-Public\Gustav\Content\[PAK]_CharacterVisuals\ _merged.lsf
-Public\GustavDev\Content\[PAK]_CharacterVisuals\ _merged.lsf
+`Public\Shared\Content\[PAK]_CharacterVisuals\ _merged.lsf`
+`Public\SharedDev\Content\[PAK]_CharacterVisuals\ _merged.lsf`
+`Public\Gustav\Content\[PAK]_CharacterVisuals\ _merged.lsf`
+`Public\GustavDev\Content\[PAK]_CharacterVisuals\ _merged.lsf`
 
 Characters will be split across these files and some like Companions across multiple. 
 
