@@ -11,7 +11,7 @@ Pros:
 
 Cons:
  - Two mods can't edit the same character in the charactervisuals. Unless some values are not changed in the character visuals.
-  - for example if swapping hair colour reference only that means mods editing the meshes directly of the head, beard, hair will still be compatible with it.
+    - for example if swapping hair colour reference only that means mods editing the meshes directly of the head, beard, hair will still be compatible with it.
 
 Location of CharacterVisuals in the game files.
 
