@@ -56,7 +56,9 @@ Either by using Decompress with Modders Multi-Tool when setting that up, as it n
 
 Why .lsf.lsx? It's the format Modders Multi-tool uses so when you convert your mod into a .pak via the tool it auto converts that.lsf.lsx into .lsf for the game to read. But having it as .lsf.lsx when editing means we can read it in our chosen program.
 
-So first and foremost when creating a .pak to replace heads and/or textures you want to copy the merged of the head you're editing. 
+# Replacing the Mesh/Textures Directly
+
+So first and foremost when creating a .pak to replace head meshes and/or textures you want to copy the merged of the head you're editing. 
 
 `Public\Shared\Content\Assets\Characters\Race You're editing\Heads\Head You're Editing`
 
