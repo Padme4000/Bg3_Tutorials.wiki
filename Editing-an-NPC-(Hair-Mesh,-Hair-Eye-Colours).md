@@ -2,12 +2,16 @@
 
 So one of the main places where NPC's have their hair, skin, eyes and colours all defined is in the CharacterVisuals
 
-for changing a characters hair/beard mesh also best to do it here. to avoid wrong skeleton behaviours and maybe conflicting with other mods that may add NPC hairs for Tav
+For changing a characters hair/beard mesh you can also do it here. In fact in some ways if a mod is adding directly the NPC asset to Tav without making a duplicate of it, it would also effect that mod. So editing the values in the Character Visuals sometimes can be more beneficial. Though sadly incompatible then with people wanting to swap 
 
-edit the character visuals the character appears in.
+So some Pros and Cons of using CharacterVisuals to edit the meshes.
 
-can be found in any of these:
+Pros:
+ - If a mod is adding the NPC asset to Tav without duplicating the asset this will mean your edits won't effect those mods
 
+Cons:
+ - Two mods can't edit the same character in the charactervisuals. Unless some values are not changed in the character visuals.
+  - for example if swapping hair colour reference only that means mods editing the meshes directly of the head, beard, hair will still be compatible with it.
 
 Location of CharacterVisuals in the game files.
 
@@ -18,7 +22,22 @@ Public\GustavDev\Content\[PAK]_CharacterVisuals\ _merged.lsf
 
 Characters will be split across these files and some like Companions across multiple. 
 
-some characters do go by different names rather than directly their name. for example Minthara in charactervisuals goes by DrowCommander
+Some characters do go by different names rather than directly their name. for example Minthara in charactervisuals goes by DrowCommander
+
+## Locating the in file name of a Character
+
+To find their in file name we have to search in the English.loca (converted to xml) for their name. Sometimes they are multiple times in the localisation file so you may need to do multiple searches until you find correct one.
+
+Just be aware the localisation file is full of spoilers.
+
+Ctrl + F and type >Name< so for example searching for >Minthara<
+
+In this case it comes up with 13 so we want to copy the handle. The section in the "" like in the image below
+
+![](https://i.imgur.com/GdwAojX.png)
+
+
+WIP FROM THIS POINT ON
 
 but once you find them copy their section into your mods folder. Path can be Public/Yoursharedfolder/Content/[PAK]_CharacterVisuals/_merged.lsf even if the entry is in the Gustav section.
 
