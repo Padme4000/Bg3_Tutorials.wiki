@@ -62,7 +62,7 @@ Why .lsf.lsx? It's the format Modders Multi-tool uses so when you convert your m
 
 # Replacing the Mesh/Textures Directly
 
-So first and foremost when creating a .pak to replace head meshes and/or textures you want to copy the merged of the head you're editing. 
+So first and foremost when creating a .pak to replace meshes and/or textures you want to copy the merged of the mesh you're editing. Using head as an example:
 
 `Public\Shared\Content\Assets\Characters\Race You're editing\Heads\Head You're Editing`
 
@@ -115,8 +115,6 @@ so all these have merged.lsf files that have hair/eye colour values for NPC's an
 best thing to check if an edit is working is make the value an extreme
 My mini tool tools section has a colour converter for Hex to the games sRGB 0 - 1.0 values found [here](https://www.nexusmods.com/baldursgate3/mods/502). 
 
-Thinking of making it a separate exe on the page too just for ease of use.
-
 For these values never have any , in between the numbers.
 
 ![](https://i.imgur.com/2U2w6Ma.png)
@@ -127,3 +125,7 @@ Make sure textures and meshes have uppercase extensions
 
 so .DDS not .dds
 .GR2 not .gr2
+
+# Replacing the LSX/LSF Files Directly
+
+So this is placed under Character Editor Presets as it is similar in how it is done, but where the files might be are different.
