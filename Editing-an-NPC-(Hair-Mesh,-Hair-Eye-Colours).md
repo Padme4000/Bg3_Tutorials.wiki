@@ -1,3 +1,7 @@
+# Editing Editing an NPC (Hair Mesh, Hair Eye Colours)
+
+So there are several ways to edit properties of an NPC. If they have unique meshes, materials (for eyes, hair colour and such) then the best method is directly replacing those assets instead of editing their CharacterVisuals file. This way mods that do need to edit that file will be compatible with your mod if those assets unique identifiers are not changed.
+
 # Character Visuals
 
 So one of the main places where NPC's have their hair, skin, eyes and colours all defined is in the CharacterVisuals
