@@ -2,7 +2,7 @@
 
 Used to set visuals of equipment per race/gender.
 
-| Race/Gender | UUID |
+| Race | UUID |
 | ------------- | ------------- |
 | human female | 71180b76-5752-4a97-b71f-911a69197f58 |
 | human male | 7d73f501-f65e-46af-a13b-2cacf3985d05 |
@@ -32,7 +32,7 @@ Used to set visuals of equipment per race/gender.
 # Races.lsx/CharacterCreationAppearanceVisuals.lsx
 Used to assign heads, hair, horns, beards, etc per race.
 
-| Race/Gender | UUID |
+| Race | UUID |
 | ------------- | ------------- |
 | Humanoid | 899d275e-9893-490a-9cd5-be856794929f |
 | Human | 0eb594cb-8820-4be6-a58d-8be7a1a98fba |
